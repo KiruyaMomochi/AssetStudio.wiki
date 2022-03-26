@@ -23,3 +23,18 @@ See <https://github.com/dotnet/msbuild/issues/4704>, adding `GenerateResourceUse
 	<GenerateResourceUsePreserializedResources>true</GenerateResourceUsePreserializedResources>
 </PropertyGroup>
 ```
+
+### Move DLLs to .NET native path
+
+```patch
+ <ContentWithTargetPath Include="Libraries\x86\fmod.dll">
+     <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+-    <TargetPath>x64\fmod.dll</TargetPath>
++    <TargetPath>runtimes\win-x86\native\fmod.dll</TargetPath>
+ </ContentWithTargetPath>
+ <ContentWithTargetPath Include="Libraries\x64\fmod.dll">
+     <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+-    <TargetPath>x86\fmod.dll</TargetPath>
++    <TargetPath>runtimes\win-x64\native\fmod.dll</TargetPath>
+ </ContentWithTargetPath>
+```
