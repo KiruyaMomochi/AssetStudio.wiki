@@ -2,3 +2,4 @@ Basically: put native libraries unser `runtimes/<RID>/native/`, .net will magica
 
 - [Automatic native and managed DLLs extracting from Nuget Package - Stack Overflow](https://stackoverflow.com/questions/40104838/automatic-native-and-managed-dlls-extracting-from-nuget-package).
 - [Guide for packaging C# library using P/Invoke to per-architecture and/or per-platform C++ native DLLs - Nuget](https://github.com/NuGet/Home/issues/8623)
+- [Architecture-specific folders - Microsoft Docs](https://docs.microsoft.com/en-us/nuget/create-packages/supporting-multiple-target-frameworks#architecture-specific-folders)
