@@ -19,15 +19,20 @@ We can build an x86 library from x64 gcc directly. However, for arm64 we may nee
 
 #### WebAssembly
 
-Use `browser-wasm` architecture-specific folder. Then add a props file with `NativeFileReferences`.
+Example: [OpenCvSharp does this](https://github.com/shimat/opencvsharp/tree/master/nuget).
 
-For example, see how [OpenCvSharp does this](https://github.com/shimat/opencvsharp/tree/master/nuget).
+Use `browser-wasm` architecture-specific folder. Then add a props file with `NativeFileReferences`.
 
 Microsoft docs: <https://docs.microsoft.com/en-us/aspnet/core/blazor/webassembly-native-dependencies#package-native-dependencies-in-a-nuget-package>
 
 ### Xamarin
 
 #### Android
+
+Example: [libvlc-nuget](https://github.com/mfkl/libvlc-nuget).
+
+Nuget package should include a directory `build` containing a `xxx.targets` file.
+This file need to use `AndroidNativeLibrary`.
 
 - See [From a convention-based working directory](https://docs.microsoft.com/en-us/nuget/create-packages/creating-a-package#from-a-convention-based-working-directory) for directory convention
 To run `CMake` targeting Android, you need NDK installed first.
