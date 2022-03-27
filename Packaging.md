@@ -19,7 +19,7 @@ We can build an x86 library from x64 gcc directly. However, for arm64 we may nee
 
 #### WebAssembly
 
-Example: [OpenCvSharp does this](https://github.com/shimat/opencvsharp/tree/master/nuget).
+Example: [OpenCvSharp](https://github.com/shimat/opencvsharp/tree/master/nuget).
 
 Use `browser-wasm` architecture-specific folder. Then add a props file with `NativeFileReferences`.
 
