@@ -20,6 +20,7 @@ We can build an x86 library from x64 gcc directly. However, for arm64 we may nee
 #### WebAssembly
 
 We must build **static** library targeting wasm. We can best to build using .NET built-in Emscripten.
+<https://github.com/dotnet/runtime/issues/61600#issuecomment-969130532> may be helpful.
 
 Example: [OpenCvSharp](https://github.com/shimat/opencvsharp/tree/master/nuget).
 
