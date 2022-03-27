@@ -25,8 +25,11 @@ For example, see how [OpenCvSharp does this](https://github.com/shimat/opencvsha
 
 Microsoft docs: <https://docs.microsoft.com/en-us/aspnet/core/blazor/webassembly-native-dependencies#package-native-dependencies-in-a-nuget-package>
 
-### Xamarin - Android
+### Xamarin
 
+#### Android
+
+- See [From a convention-based working directory](https://docs.microsoft.com/en-us/nuget/create-packages/creating-a-package#from-a-convention-based-working-directory) for directory convention
 To run `CMake` targeting Android, you need NDK installed first.
 
 Then we need to call it from command line. See [Android Doc's Configure CMake](https://developer.android.com/studio/projects/configure-cmake#include-other-cmake-projects):
@@ -40,8 +43,6 @@ cmake
 -DCMAKE_TOOLCHAIN_FILE=android-sdk/ndk/ndk-version/build/cmake/android.toolchain.cmake
 -G Ninja
 ```
-
-- See [From a convention-based working directory](https://docs.microsoft.com/en-us/nuget/create-packages/creating-a-package#from-a-convention-based-working-directory) for directory convention
 
 Our Android platform version must be at least `17`, or `malloc_usable_size` does not exist. Reference NDK code:
 ```c++
