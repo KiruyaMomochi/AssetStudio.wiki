@@ -3,6 +3,8 @@
 
 ## Native DLL
 
+Reference [ja]: [DllImport クロスプラットフォーム nuget パッケージ作成方法(unitypackage もあるよ！)](https://qiita.com/TNaruto/items/ac36d87fed07e80ee8be)
+
 ### .NET Core
 
 Basically: put native libraries unser `runtimes/<RID>/native/`, .net will magically find them (by building a runtime.json). When reference is needed, build a NuGet package.
