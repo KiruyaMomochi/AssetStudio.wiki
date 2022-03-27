@@ -28,3 +28,17 @@ cmake
 ```
 
 - See [From a convention-based working directory](https://docs.microsoft.com/en-us/nuget/create-packages/creating-a-package#from-a-convention-based-working-directory) for directory convention
+
+Our Android platform version must be at least `17`, or `malloc_usable_size` does not exist. Reference NDK code:
+```c++
+/**
+ * [malloc_usable_size(3)](http://man7.org/linux/man-pages/man3/malloc_usable_size.3.html)
+ * returns the actual size of the given heap block.
+ *
+ * Available since API level 17.
+ */
+
+#if __ANDROID_API__ >= 17
+size_t malloc_usable_size(const void* __ptr) __INTRODUCED_IN(17);
+#endif /* __ANDROID_API__ >= 17 */
+```
