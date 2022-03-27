@@ -7,7 +7,7 @@ Reference [ja]: [DllImport クロスプラットフォーム nuget パッケー�
 
 ### .NET Core
 
-Basically: put native libraries unser `runtimes/<RID>/native/`, .net will magically find them (by building a runtime.json). When reference is needed, build a NuGet package.
+Basically: put native libraries unser `runtimes/<RID>/native/`, .net will magically find them (by building a runtime.json). When reference is needed, build a NuGet package. For full rid list see [runtime.json in dotnet/runtime](https://github.com/dotnet/runtime/blob/main/src/libraries/Microsoft.NETCore.Platforms/src/runtime.json).
 
 - [Automatic native and managed DLLs extracting from Nuget Package - Stack Overflow](https://stackoverflow.com/questions/40104838/automatic-native-and-managed-dlls-extracting-from-nuget-package).
 - [Guide for packaging C# library using P/Invoke to per-architecture and/or per-platform C++ native DLLs - Nuget](https://github.com/NuGet/Home/issues/8623)
