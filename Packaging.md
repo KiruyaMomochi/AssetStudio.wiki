@@ -13,4 +13,18 @@ Basically: put native libraries unser `runtimes/<RID>/native/`, .net will magica
 
 ### Xamarin - Android
 
+To run `CMake` targeting Android, you need NDK installed first.
+
+Then we need to call it from command line. See [Android Doc's Configure CMake](https://developer.android.com/studio/projects/configure-cmake#include-other-cmake-projects):
+```bash
+cmake
+-Hpath/to/cmakelists/folder
+-Bpath/to/generated/ninja/project/debug/ABI
+-DANDROID_ABI=ABI                               // For example, arm64-v8a
+-DANDROID_PLATFORM=platform-version-string      // For example, android-16
+-DANDROID_NDK=android-sdk/ndk/ndk-version
+-DCMAKE_TOOLCHAIN_FILE=android-sdk/ndk/ndk-version/build/cmake/android.toolchain.cmake
+-G Ninja
+```
+
 - See [From a convention-based working directory](https://docs.microsoft.com/en-us/nuget/create-packages/creating-a-package#from-a-convention-based-working-directory) for directory convention
