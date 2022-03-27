@@ -17,6 +17,14 @@ Basically: put native libraries unser `runtimes/<RID>/native/`, .net will magica
 
 We can build an x86 library from x64 gcc directly. However, for arm64 we may need a toolchain file.
 
+#### WebAssembly
+
+Use `browser-wasm` architecture-specific folder. Then add a props file with `NativeFileReferences`.
+
+For example, see how [OpenCvSharp does this](https://github.com/shimat/opencvsharp/tree/master/nuget).
+
+Microsoft docs: <https://docs.microsoft.com/en-us/aspnet/core/blazor/webassembly-native-dependencies#package-native-dependencies-in-a-nuget-package>
+
 ### Xamarin - Android
 
 To run `CMake` targeting Android, you need NDK installed first.
