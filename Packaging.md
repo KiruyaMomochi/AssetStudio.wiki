@@ -19,11 +19,17 @@ We can build an x86 library from x64 gcc directly. However, for arm64 we may nee
 
 #### WebAssembly
 
+We must build **static** library targeting wasm. It's best to build using .NET built-in Emscripten.
+
 Example: [OpenCvSharp](https://github.com/shimat/opencvsharp/tree/master/nuget).
 
 Use `browser-wasm` architecture-specific folder. Then add a props file with `NativeFileReferences`.
 
-Microsoft docs: <https://docs.microsoft.com/en-us/aspnet/core/blazor/webassembly-native-dependencies#package-native-dependencies-in-a-nuget-package>
+**Notice**: For static library, `DllImport` does not add prefix `lib`. Therefore, library file name should be `Texture2DDecoderNative.a`, without `lib` prefix.
+
+Microsoft docs: 
+- <https://docs.microsoft.com/en-us/aspnet/core/blazor/webassembly-native-dependencies#package-native-dependencies-in-a-nuget-package>
+- <https://docs.microsoft.com/en-us/dotnet/standard/native-interop/cross-platform>
 
 ### Xamarin
 
