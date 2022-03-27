@@ -13,6 +13,10 @@ Basically: put native libraries unser `runtimes/<RID>/native/`, .net will magica
 - [Guide for packaging C# library using P/Invoke to per-architecture and/or per-platform C++ native DLLs - Nuget](https://github.com/NuGet/Home/issues/8623)
 - [Architecture-specific folders - Microsoft Docs](https://docs.microsoft.com/en-us/nuget/create-packages/supporting-multiple-target-frameworks#architecture-specific-folders)
 
+#### Linux
+
+We can build an x86 library from x64 gcc directly. However, for arm64 we may need a toolchain file.
+
 ### Xamarin - Android
 
 To run `CMake` targeting Android, you need NDK installed first.
