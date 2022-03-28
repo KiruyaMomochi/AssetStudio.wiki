@@ -38,6 +38,8 @@ size_t malloc_usable_size(const void* __ptr) __INTRODUCED_IN(17);
 
 ### Apple
 
+- [Building a Universal macOS Binary - Apple Developer](https://developer.apple.com/documentation/apple-silicon/building-a-universal-macos-binary)
+
 #### `No SDK found at specified location.`
 
 https://docs.microsoft.com/en-us/answers/questions/296951/visual-studio-for-mac-no-sdk-found-at-specified-lo.html
