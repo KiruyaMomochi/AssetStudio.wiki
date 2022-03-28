@@ -32,9 +32,7 @@ Microsoft docs:
 - <https://docs.microsoft.com/en-us/aspnet/core/blazor/webassembly-native-dependencies#package-native-dependencies-in-a-nuget-package>
 - <https://docs.microsoft.com/en-us/dotnet/standard/native-interop/cross-platform>
 
-### Xamarin
-
-#### Android
+### Android
 
 Example: [libvlc-nuget](https://github.com/mfkl/libvlc-nuget).
 
@@ -69,3 +67,9 @@ Our Android platform version must be at least `17`, or `malloc_usable_size` does
 size_t malloc_usable_size(const void* __ptr) __INTRODUCED_IN(17);
 #endif /* __ANDROID_API__ >= 17 */
 ```
+
+### Apple
+
+#### `No SDK found at specified location.`
+
+https://docs.microsoft.com/en-us/answers/questions/296951/visual-studio-for-mac-no-sdk-found-at-specified-lo.html
